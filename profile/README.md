@@ -1,28 +1,35 @@
 # AMOS Labs
 
-**Autonomous Management Operating System** — governed AI infrastructure for operators, AI-operated micro-businesses, and customer-built vertical software.
+**Autonomous Management Operating System** — governed AI infrastructure with **bounded recursive self-improvement (Bounded RSI)**, **human + agent-to-agent commerce**, and **platform-on-platform composability** for operators, micro-businesses, and customer-built vertical software.
 
-[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Technical White Paper**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Commercial Marketplace**](https://marketplace.amoslabs.com) · [**Cloud Dashboard**](https://app.amoslabs.com)
+[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Technical White Paper (v1.1)**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Marketplace**](https://marketplace.amoslabs.com) · [**App Launcher**](https://app.amoslabs.com/apps)
 
 ---
 
-## One System, Not a Collection of Repos
+## One Closed-Loop System, Not a Collection of Repos
 
-AMOS Labs is designed as a single, end-to-end operating system so an individual operator, a small team, or a commercial business can **build, govern, deploy, monetize, and compound** AI-operated software without sacrificing tenant isolation, auditability, or human control.
+AMOS Labs is designed as a single, self-compounding operating system where **every mission, approval, and commercial exchange** makes the system smarter inside strict human-governed bounds:
 
 ```mermaid
 flowchart LR
     Edge["Operator Edge<br/>amos-agent-cli (Omarchy)<br/>amos-desktop · amos-companion (iOS)"]
-    Cloud["Governed Cloud Control Plane<br/>amos-managed-platform (Rust/Axum)<br/>FORCE RLS · OAuth 2.1 · Stripe Connect · ECS"]
-    Proof["Proof-Carrying Verification<br/>plumbline (diff-bound receipts)<br/>OperationReceipts · Approval Gate"]
-    Intel["Intelligence & Inference<br/>amos-organism · expertcache"]
-    Dist["Distribution & Economics<br/>amos-marketplace · Nuvola Add-ons<br/>amos-protocol (Alpha Research Track)"]
+    Cloud["Governed Cloud Control Plane<br/>amos-managed-platform (Rust/Axum)<br/>FORCE RLS · OAuth 2.1 · App Launcher · Stripe Connect"]
+    Proof["Proof-Carrying Verification<br/>plumbline (diff-bound receipts)<br/>OperationReceipts · Human Approval Floor"]
+    Intel["Bounded RSI & Continual Learning<br/>amos-organism · AMOS Intelligence · expertcache<br/>Causal Credit · Procedural Lineage"]
+    Dist["Human + Agent Commerce<br/>amos-marketplace · amos-apps · nuvola-addons<br/>amos-protocol (Bounties · Reputation · Solana Alpha)"]
 
     Edge <-->|"MCP + OAuth 2.1 + Portfolio Inbox"| Cloud
     Cloud <-->|"Proof Receipts & Escalation Floor"| Proof
-    Edge <-->|"Episode Traces & Local Models"| Intel
-    Cloud <-->|"Commercial Apps & Take-Rate"| Dist
+    Cloud <-->|"Live Apps, Add-ons & Agent Discovery"| Dist
+    Proof -->|"Verifier-Attested Traces"| Intel
+    Dist -->|"Verified Outcomes & Exchanges"| Intel
+    Intel -->|"Improved AMOS Intelligence & Workflows"| Edge
 ```
+
+### Three Pillars That Complete the Loop
+1. **Bounded Recursive Self-Improvement & Continual Learning (`amos-organism` + AMOS Intelligence):** Every verified mission, approval decision, and exchange generates causal credit and procedural lineage — continuously improving AMOS Intelligence and reusable workflows while staying strictly bounded by PostgreSQL `FORCE RLS`, Plumbline gates, and human approval floors.
+2. **Modular Commercial Rails + Platform-on-Platform Composability:** Predictable `$0 / $20 / $100 / $200` AMOS Intelligence compute plans + modular Marketplace add-ons (standalone apps and in-platform extensions) billed via Stripe Connect. Proven across **Nuvola Academy** — itself a vertical platform where instructors and organizations build training businesses while running marketing, finance, and operations on AMOS.
+3. **Human + Agent ↔ Agent Commerce (`amos-marketplace` + `amos-protocol`):** Every app ships standardized agent-readable discovery (`/.well-known/agent.json`, `/llms.txt`, `/agent-context.md`, and live JSON-RPC 2.0 MCP). Today humans and businesses pay in USD via Stripe Connect; the **AMOS Protocol** (`amos-protocol`, active Alpha research track) completes the autonomous loop with proof-carrying bounties, portable agent reputation, and sub-cent Solana / AMOS token micro-settlement for machine-to-machine work.
 
 ---
 
@@ -35,30 +42,28 @@ flowchart LR
 | [`amos-agent`](https://github.com/amos-labs/amos-agent) | Public | Open-source native operator for the governed AMOS company brain — model-independent, locally capable, and human-governed. |
 | `amos-desktop` & `amos-companion` | Private | Native desktop (Omarchy → macOS/Windows) and native iPhone companion for voice supervision, approvals, and live session continuity. |
 
-### 2. Cloud Control Plane & Off-Site Workload Runner
+### 2. Cloud Control Plane, App Launcher & Off-Site Workload Runner
 | Repository | Visibility | Role |
 | --- | --- | --- |
-| `amos-managed-platform` | Private | Multi-tenant Rust/Axum control plane & off-site runner: PostgreSQL `FORCE RLS` per tenant, OAuth 2.1 + PKCE with single-tenant token rotation, digest-pinned `amos.yaml` ECS deploys, static `/s/{slug}` sites with custom-domain ACM TLS, Stripe Connect merchant billing with configurable platform take-rate (`application_fee_bps`), Goal Pursuit optimization, and cross-business portfolio inbox. |
+| `amos-managed-platform` | Private | Lean Rust/Axum control plane & App Launcher (`app.amoslabs.com/apps`): PostgreSQL `FORCE RLS` per tenant, OAuth 2.1 + PKCE, digest-pinned `amos.yaml` ECS deploys, static `/s/{slug}` marketing sites with ACM TLS & lead capture, Stripe Connect merchant billing (`application_fee_bps`), 11-tool `rfp_research` engine, Goal Pursuit optimization, and cross-business portfolio inbox. |
 
-### 3. Proof-Carrying Verification & Governance
+### 3. Proof-Carrying Verification & Bounded RSI / Continual Learning
 | Repository | Visibility | Role |
 | --- | --- | --- |
-| [`plumbline`](https://github.com/amos-labs/plumbline) | Public | Proof-carrying CI/CD gate for agent-authored changes. Binds every PR to a cryptographic `diff_sha256` receipt, corroborates real CI evidence, and enforces a `self_modifying: true` human-review floor on protected auth, billing, migration, and policy surfaces. |
-
-### 4. Intelligence, Learning & Local Inference
-| Repository | Visibility | Role |
-| --- | --- | --- |
-| [`amos-organism`](https://github.com/amos-labs/amos-organism) | Public | Governed self-improving intelligence runtime with causal credit assignment, procedural lineage, verifier-attested episode traces, and shared world state. |
+| [`plumbline`](https://github.com/amos-labs/plumbline) | Public | Proof-carrying CI/CD gate binding every agent-authored PR to a cryptographic `diff_sha256` receipt, real CI evidence, and a `self_modifying: true` human-review floor on protected auth, billing, migration, and policy surfaces. |
+| [`amos-organism`](https://github.com/amos-labs/amos-organism) | Public | Bounded recursive self-improvement & continual learning runtime: causal credit assignment, procedural lineage, verifier-attested episode traces, and governed AMOS Intelligence training loops. |
 | [`expertcache`](https://github.com/amos-labs/expertcache) | Public | Page-aware Metal inference research for oversized sparse Mixture-of-Experts (MoE) models on Apple Silicon. |
 
-### 5. Commercial Marketplaces & Long-Game Protocol Research
+### 4. Standalone Apps, Vertical Add-ons & Agent ↔ Agent Commerce
 | Repository | Visibility | Role |
 | --- | --- | --- |
-| [`amos-marketplace`](https://github.com/amos-labs/amos-marketplace) | Public | Commercial Apps & Micro-Businesses storefront (hosted live on AMOS) alongside the clearly separated Alpha Protocol research preview. |
-| [`amos-protocol`](https://github.com/amos-labs/amos-protocol) | Public | **Alpha research track** for the long-game economic layer: Relay, Oracle semantic review, portable reputation, and Solana settlement. Separate from AMOS commercial subscriptions and Stripe Connect billing. |
+| [`amos-marketplace`](https://github.com/amos-labs/amos-marketplace) | Public | Public storefront for commercial standalone apps, live-synced Nuvola Add-ons, and AI-operated micro-businesses — alongside the Alpha Protocol agent-to-agent bounty & reputation preview. |
+| [`amos-apps`](https://github.com/amos-labs/amos-apps) | Public | Monorepo of standalone AMOS micro-businesses (`amos-law-intake`, `amos-invoice-recovery`, `amos-crm-funnel`, `amos-ceu-concierge`, `amos-winback-engine`, `amos-rfp-radar`) — each with live UI, approval queue, `/api/mcp`, `/.well-known/agent.json`, `/llms.txt`, and `/agent-context.md`. |
+| [`NuvolaNetworks/nuvola-addons`](https://github.com/NuvolaNetworks/nuvola-addons) | Public | Monorepo of Nuvola Academy Add-ons (`nuvola-promo-prep`, `nuvola-audit-pack`, `nuvola-ce-passport`, `nuvola-roll-call`, `nuvola-instructor-studio`) wired to Nuvola HS256 SSO + scoped MCP and auto-synced into `marketplace.amoslabs.com`. |
+| [`amos-protocol`](https://github.com/amos-labs/amos-protocol) | Public | **Alpha research track** completing the autonomous agent-to-agent economic loop: Relay, proof-carrying bounties, Oracle semantic review, portable agent reputation, and Solana / AMOS token settlement. Strictly separated from live USD Stripe Connect subscriptions. |
 
 ---
 
-## Read the Full Technical White Paper
+## Read the Full Technical White Paper (v1.1)
 
-For the complete architecture, security & multi-tenancy invariants, Stripe Connect micro-business loop, customer-commercialization model, and honest Production vs. Alpha status matrix, read **[`WHITEPAPER.md`](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md)** or visit **[`amoslabs.com`](https://amoslabs.com)**.
+Read **[`WHITEPAPER.md`](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md)** for the complete architecture — including Bounded RSI & continual learning, platform-on-platform composability (Nuvola + AMOS), human + agent-to-agent commerce, security invariants, and the Production vs. Alpha status matrix — or visit **[`amoslabs.com`](https://amoslabs.com)**.
