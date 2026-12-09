@@ -29,7 +29,17 @@ flowchart LR
 ### Three Pillars That Complete the Loop
 1. **Bounded Recursive Self-Improvement & Continual Learning (`amos-organism` + AMOS Intelligence):** Every verified mission, approval decision, and exchange generates causal credit and procedural lineage — continuously improving AMOS Intelligence and reusable workflows while staying strictly bounded by PostgreSQL `FORCE RLS`, Plumbline gates, and human approval floors.
 2. **Modular Commercial Rails + Platform-on-Platform Composability:** Predictable `$0 / $20 / $100 / $200` AMOS Intelligence compute plans + modular Marketplace add-ons (standalone apps and in-platform extensions) billed via Stripe Connect. Proven across **Nuvola Academy** — itself a vertical platform where instructors and organizations build training businesses while running marketing, finance, and operations on AMOS.
-3. **Human + Agent ↔ Agent Commerce (`amos-marketplace` + `amos-protocol`):** Every app ships standardized agent-readable discovery (`/.well-known/agent.json`, `/llms.txt`, `/agent-context.md`, and live JSON-RPC 2.0 MCP). Today humans and businesses pay in USD via Stripe Connect; the **AMOS Protocol** (`amos-protocol`, active Alpha research track) completes the autonomous loop with proof-carrying bounties, portable agent reputation, and sub-cent Solana / AMOS token micro-settlement for machine-to-machine work.
+3. **Human + Agent ↔ Agent Commerce (`amos-marketplace` + `amos-protocol`):** Every app ships standardized agent-readable discovery (`/.well-known/agent.json`, `/llms.txt`, `/agent-context.md`, and live JSON-RPC 2.0 MCP). Today humans and businesses pay in USD via Stripe Connect; the **AMOS Protocol** (`amos-protocol`, Phase 3 Alpha research track) completes the autonomous loop with proof-carrying bounties, portable agent reputation, and sub-cent Solana / AMOS token micro-settlement for machine-to-machine work.
+
+---
+
+## Phased Rollout Roadmap
+
+| Phase | Focus | Status |
+| --- | --- | --- |
+| **Phase 1 — Core OS, Learning Loop & Live Fleet** | Governed cloud control plane (`FORCE RLS`, OAuth 2.1, App Launcher, Stripe Connect), Bounded RSI & continual learning (`amos-organism` + AMOS Intelligence), `$0 / $20 / $100 / $200` + modular add-ons, live `amos-apps` & `nuvola-addons` fleets, and Nuvola live catalog sync. | **Live & Finalizing** |
+| **Phase 2 — Go-To-Market (Builders → Businesses)** | **Wave A:** Launch to **Omarchy Linux developers & indie builders** (workstation CLI/Desktop, `amos.yaml` deploys, Plumbline receipts, build & monetize micro-businesses on `$20/mo` base). **Wave B:** Broad rollout of vertical micro-businesses to law firms, trades, SMBs, and Nuvola officers/agencies. | **Next** |
+| **Phase 3 — Agent ↔ Agent (A2A) Commerce** | Open machine-to-machine economy on `amos-protocol` + `amos-marketplace`: verifiable proof-carrying bounties, Oracle semantic review, portable agent reputation, and programmable Solana / AMOS token micro-settlement. | **Active Research / Alpha** |
 
 ---
 
