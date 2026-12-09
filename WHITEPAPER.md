@@ -4,7 +4,7 @@
 
 - **Website:** [https://amoslabs.com](https://amoslabs.com)
 - **GitHub Organization:** [https://github.com/amos-labs](https://github.com/amos-labs)
-- **Live Commercial Marketplace:** [https://amos-labs-amos-marketplace.custom.amoslabs.com](https://amos-labs-amos-marketplace.custom.amoslabs.com)
+- **Live Commercial Marketplace:** [https://marketplace.amoslabs.com](https://marketplace.amoslabs.com)
 - **Protocol Research Architecture:** [`amos-protocol/docs/core/architecture.md`](https://github.com/amos-labs/amos-protocol/blob/main/docs/core/architecture.md)
 - **Status:** Living technical document — explicitly distinguishes **Production Commercial Systems** from **Beta** and **Alpha Research** tracks (Section 7).
 

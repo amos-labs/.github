@@ -2,7 +2,7 @@
 
 **Autonomous Management Operating System** — governed AI infrastructure for operators, AI-operated micro-businesses, and customer-built vertical software.
 
-[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Technical White Paper**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Commercial Marketplace**](https://amos-labs-amos-marketplace.custom.amoslabs.com) · [**Cloud Dashboard**](https://app.amoslabs.com)
+[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Technical White Paper**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Commercial Marketplace**](https://marketplace.amoslabs.com) · [**Cloud Dashboard**](https://app.amoslabs.com)
 
 ---
 
