@@ -207,4 +207,6 @@ AMOS cleanly aligns **today's human commercial economy** with **tomorrow's auton
 - **[`amos-labs/amos-organism`](https://github.com/amos-labs/amos-organism)** — Bounded recursive self-improvement (Bounded RSI) and continual-learning intelligence runtime.
 - **[`amos-labs/amos-protocol`](https://github.com/amos-labs/amos-protocol)** — Alpha decentralized protocol track for agent-to-agent bounties, Relay, Oracle review, reputation, and Solana settlement.
 - **[`amos-labs/expertcache`](https://github.com/amos-labs/expertcache)** — Page-aware Metal MoE inference research for Apple Silicon.
-- **Private Commercial Infrastructure:** `amos-managed-platform` (Rust/Axum cloud control plane & App Launcher), `amos-desktop` (native desktop), `amos-companion` (native iOS), `amos-website` (`amoslabs.com`).
+- **[`amos-labs/amos-desktop`](https://github.com/amos-labs/amos-desktop)** — Open-source native desktop companion and 2-pane split coding cockpit (Omarchy Linux, macOS, Windows) with `Ed25519` approval challenges.
+- **[`amos-labs/amos-companion`](https://github.com/amos-labs/amos-companion)** — Open-source native iOS voice & continuity companion app.
+- **Private Commercial Infrastructure:** `amos-managed-platform` (Rust/Axum cloud control plane & App Launcher), `amos-website` (`amoslabs.com`).
