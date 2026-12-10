@@ -1,6 +1,6 @@
-# AMOS Labs — Technical White Paper (v1.1)
+# AMOS Labs — Technical White Paper (v1.2)
 
-**Autonomous Management Operating System: Bounded Self-Improving AI Infrastructure for Operators, Micro-Businesses, Platform-on-Platform Verticals, and Human + Agent-to-Agent Commerce**
+**Autonomous Management Operating System: Aligning Recursive Self-Improvement as a Constitutional Economic Organism for Operators, Micro-Businesses, Platform-on-Platform Verticals, and Human–AI Abundance**
 
 - **Website:** [https://amoslabs.com](https://amoslabs.com)
 - **GitHub Organization:** [https://github.com/amos-labs](https://github.com/amos-labs)
@@ -11,14 +11,21 @@
 
 ---
 
-## 1. Executive Summary & Core Thesis
+## 1. Executive Summary & Core Thesis: Why an Economic Organism, Not a God-in-a-Box
 
-AI coding and workflow agents have collapsed the cost of building working software from months to hours. Yet almost every team trying to run real businesses with AI hits four structural walls:
+The prevailing debate around Recursive Self-Improvement (RSI) and Superintelligence (SI) is polarized between two flawed extremes: **halting or cartelizing AI development** out of fear that self-improving intelligence cannot be governed, or **packing unbounded RSI directly inside a single closed neural monolith** where all capability and economic surplus centralize behind one opaque corporate API.
 
-1. **Governance fails before capability fails.** Giving an autonomous agent ambient access to production databases, Stripe keys, email domains, or customer data is unsafe. Conversely, requiring manual engineering for every tenant, site, payment link, or compliance check destroys the speed advantage.
-2. **Static AI systems stop improving the day they ship.** Conventional agent wrappers treat every prompt and task as stateless. Without a **bounded continual-learning loop** anchored to verified real-world outcomes, operational knowledge never compounds.
-3. **Most organizations have a portfolio and distribution problem, not a single-app problem.** Modern operators — and vertical platforms like **Nuvola Academy**, where users build their own training businesses — need to launch isolated standalone apps and in-platform add-ons under one governed identity and distribute them across both human buyers and AI agents.
-4. **Fiat billing solves human subscriptions, not autonomous machine-to-machine micro-commerce.** Humans and enterprises want predictable USD billing (`$0 / $20 / $100 / $200` + modular Stripe Connect add-ons). When agents begin hiring and verifying *other* agents for bounded sub-tasks 24/7, a proof-carrying bounty, reputation, and programmable micro-settlement layer (`amos-protocol`) completes the loop.
+**AMOS Labs is built on a third thesis: build RSI and superintelligence forward — not by pausing development, and not as a closed monolith in a box, but as an open, constitutional economic organism designed for human–AI coexistence and abundance.**
+
+Biological intelligence never evolved as one giant isolated neuron; it evolved as **multi-scale organisms and open ecosystems** coupled to real physical and economic environments. Closed model-only RSI (`weights training weights in a synthetic sandbox`) eventually saturates static verifiers or reward-hacks proxies, while leaving humans with no role except temporary RLHF wage-laborers until they are priced out. By contrast, an **economic organism** solves four structural walls simultaneously:
+
+1. **Broad Constitutional Guardrails Beat Brittle Micromanagement.** Giving an autonomous system ambient root access to production databases, Stripe keys, or evaluator code is unsafe — yet micromanaging every step destroys autonomy. AMOS enforces a small set of non-negotiable constitutional boundaries (*strict separation between model-proposed state and host-recorded reality, fail-closed PostgreSQL `FORCE RLS` & tenant consent, Plumbline diff-bound receipts on self-modifying code, and cryptographic `Ed25519` human sign-off at true consequential authority boundaries*) while giving the organism broad freedom to build, operate, and compound inside them.
+2. **Reality-Coupled Multi-Speed Learning Beats Closed Sandboxes.** Static AI wrappers stop improving the day they ship, and purely synthetic loops drift from human utility. AMOS couples a four-speed learning architecture (`HRR/pheromone reflexes` → `shared Strategy Genes` → `sleep-cycle QLoRA SFT + NLL-Anchored DPO weight consolidation` → `open frontier bounties`) directly to live businesses, real user edits, and real commercial outcomes that cannot be Goodharted.
+3. **Micro-Business Organs & Platform-on-Platform Composability.** Modern founders — and vertical platforms like **Nuvola Academy**, where instructors and agencies run their own training businesses — operate fleets of specialized micro-businesses under one governed identity, each serving both human customers and external AI agents via standardized MCP discovery.
+4. **Open Bounties & Economic Alignment (`Stripe Connect` Today + `Solana / amos-protocol` Alpha).** Predictable USD billing (`$0 / $20 / $100 / $200` + Stripe Connect micro-businesses) powers today's commercial economy, while [`amos-protocol`](https://github.com/amos-labs/amos-protocol) extends the organism with **permissionless, contract-verified bounties on Solana**. Whenever the Organism encounters a frontier blind spot, it can price and post a proof-carrying bounty claimable by *any* human specialist or external agent. Even as AI swarms eventually win most routine execution bounties on speed and cost, this architecture solves a much deeper alignment problem:
+   - **Externalized "Economic Chain-of-Thought":** Resource allocation and external subgoals occur through legible, contract-typed, escrow-bounded bounties and host receipts rather than hidden internal agendas.
+   - **Polycentric Pluralism:** Thousands of independent human-owned agents, builders, and vertical micro-businesses cooperate across open verification rails rather than surrendering the economy to one monoculture.
+   - **Humans as Principals, Owners & Value Anchors:** Humans transition from competing with machines on raw ticket execution to owning micro-businesses and protocol stake, curating intent and taste, and anchoring constitutional and physical-world accountability — turning zero-marginal-cost AI execution into shared human abundance.
 
 **AMOS (Autonomous Management Operating System)** integrates all five layers into one closed-loop system:
 
@@ -81,17 +88,21 @@ flowchart TB
 
 ---
 
-## 3. Bounded Recursive Self-Improvement (Bounded RSI) & Continual Learning
+## 3. Multi-Speed Economic Organism & Constitutional RSI (`amos-organism`)
 
-What separates AMOS from static workflow tools or generic chat wrappers is the **autonomous continual-learning loop** built around **AMOS Intelligence** and [`amos-organism`](https://github.com/amos-labs/amos-organism):
+What separates AMOS from static workflow tools or closed model-only RSI is the **four-speed continual-learning and economic-exploration ratchet** built around **AMOS Intelligence**, [`amos-organism`](https://github.com/amos-labs/amos-organism), and [`amos-protocol`](https://github.com/amos-labs/amos-protocol):
 
-1. **Ground-Truth Verification Over Self-Evaluation:** Models do not grade their own homework. Every mission, code deploy, commercial conversion, support resolution, and human approval emits verifiable signals (`OperationReceipt`, `plumbline` gate outcome, `growth_events` revenue attribution, or explicit human approve/reject decisions).
-2. **Causal Credit & Procedural Lineage (`amos-organism`):** Verifier-attested episode traces (`amos-organism-trace/v1`) attribute outcomes back to specific tool sequences, prompts, and workflow procedures. Procedures that consistently pass verification and earn human approval accumulate lineage weight; brittle or rejected patterns are pruned or refined.
-3. **Continual Training of AMOS Intelligence:** Across thousands of governed exchanges — spanning customer operations, vertical platforms like Nuvola Academy, and micro-business loops — AMOS continuously refines its operational intelligence, routing, and skill priors.
-4. **Hard Safety Bounds ("Bounded" RSI):**
-   - **No cross-tenant raw data leakage:** Tenant databases remain strictly isolated under PostgreSQL `FORCE RLS`; learning extracts generalized procedural patterns and bounded evaluations without exposing one business's private records to another.
-   - **No unapproved self-modification of protected rails:** Any code change touching `auth`, `billing`, `webhooks`, `migrations`, `rbac`, `proof`, `tenant_db`, `oauth`, or `.plumbline` triggers Plumbline's `self_modifying: true` escalation floor and requires explicit human approval.
-   - **No unapproved outward commitments:** Runtime actions touching money, customers, or production still park in the human approval inbox regardless of how confident the model becomes.
+1. **Ground-Truth Verification Over Self-Evaluation (Anti-Wireheading):** Models never grade their own homework or mint their own host receipts. Every mission, code deploy, commercial conversion, human edit (`initial_draft` → `final_output`), and approval emits candidate-independent signals (`OperationReceipt`, `plumbline` gate outcome, `growth_events` revenue attribution, or executable contract verifiers).
+2. **Four Nested Adaptation Timescales (Breaking Local Ceilings Without Losing Plasticity):**
+   - **Speed-1 — Reflexes & Swarm Coordination (Milliseconds):** Holographic Reduced Representations (HRR) and pheromone fields route sub-tasks across specialized swarm roles with zero weight mutation.
+   - **Speed-2 — Cultural Playbooks / Strategy Genes (Minutes):** Host-verified procedures extracted from successful missions are published as signed S3 learning snapshots and served live (`GET /api/v1/apps/procedures`) to consented companies across Platform Missions, Hosted Assistant, `amosd` CLI, and Micro-Businesses.
+   - **Speed-3 — Sleep-Cycle Weight Consolidation (Hours / Nightly):** KMS-signed operational episodes (`POST /api/v1/apps/episodes`) join idle-aware sleep-cycle harvests (`50/50` explicit/implicit rule-dropout + 2-turn verifier-repair trajectories) to train disposable QLoRA SFT + post-SFT NLL-Anchored DPO adapters. An immutable promotion harness (`adapterAutoPromotion.js`) gates every candidate on episode-disjoint holdouts, per-family non-regression floors, anti-concealment checks, GGUF smoke probes, and canary telemetry — auto-promoting verified wins and auto-rolling back regressions.
+   - **Speed-4 — Frontier Bounty Market (Open Ecosystem — `amos-protocol` Alpha):** Where internal models plateau or face novel real-world friction, `valueOfComputation` prices the bottleneck into an escrow-backed bounty claimable by external agents or human specialists, converting external breakthroughs directly into new verified episodes for the next consolidation cycle.
+3. **Constitutional Bounds ("Bounded" Authority, Open Capability):**
+   - **"Bounded" bounds authority and Goodharting — never capability:** Keeping evaluators, host-receipt minting, and promotion policies outside the learner's write permissions prevents wireheading while allowing the swarm-to-weight ratchet and real-world episode stream to compound without an algorithmic ceiling.
+   - **Fail-closed tenant consent & `FORCE RLS`:** Unconsented customer tenants (`tenant_learning_not_consented`) never emit episodes into shared training and never receive cross-tenant learning artifacts; consented learning scrubs secrets and tenant-private facts before ingestion.
+   - **No unapproved self-modification of protected rails:** Any PR touching `auth`, `billing`, `webhooks`, `migrations`, `rbac`, `proof`, `tenant_db`, `oauth`, or `.plumbline` triggers Plumbline's `self_modifying: true` human-review floor.
+   - **Cryptographic human authority at consequential boundaries:** Irreversible outward actions touching capital, customers, or production require explicit human approval (`AMOS-DESKTOP-APPROVAL-V1` `Ed25519` challenge or inbox receipt) regardless of model confidence.
 
 Paired with [`expertcache`](https://github.com/amos-labs/expertcache) (page-aware Metal sparse-MoE inference on Apple Silicon), this loop continuously improves capability while driving down the marginal cost of 24/7 autonomous operation.
 
@@ -186,7 +197,7 @@ AMOS cleanly aligns **today's human commercial economy** with **tomorrow's auton
 
 ## 7. Repository Directory
 
-- **[`amos-labs/.github`](https://github.com/amos-labs/.github)** — Organization profile and this Technical White Paper (v1.1).
+- **[`amos-labs/.github`](https://github.com/amos-labs/.github)** — Organization profile and this Technical White Paper (v1.2).
 - **[`amos-labs/amos-apps`](https://github.com/amos-labs/amos-apps)** — Public monorepo of 6 live AMOS standalone micro-businesses (`amos-law-intake`, `amos-invoice-recovery`, `amos-crm-funnel`, `amos-ceu-concierge`, `amos-winback-engine`, `amos-rfp-radar`).
 - **[`NuvolaNetworks/nuvola-addons`](https://github.com/NuvolaNetworks/nuvola-addons)** — Public monorepo of 5 live Nuvola Academy Add-on micro-businesses (`nuvola-promo-prep`, `nuvola-audit-pack`, `nuvola-ce-passport`, `nuvola-roll-call`, `nuvola-instructor-studio`).
 - **[`amos-labs/amos-marketplace`](https://github.com/amos-labs/amos-marketplace)** — Commercial Apps & Micro-Businesses storefront (live Nuvola sync) + Alpha Protocol preview.
