@@ -1,213 +1,204 @@
-# AMOS Labs — Technical White Paper (v1.2)
+# AMOS Labs — Technical White Paper (v1.3)
 
-**Autonomous Management Operating System: Aligning Recursive Self-Improvement as a Constitutional Economic Organism for Operators, Micro-Businesses, Platform-on-Platform Verticals, and Human–AI Abundance**
+**Governed Recursive Self-Improvement (Bounded RSI) for Autonomous Economic Systems: Constitutional Verification, Multi-Speed Consolidation, and Anti-Monopoly Protocol Design**
 
-- **Website:** [https://amoslabs.com](https://amoslabs.com)
+- **Organization & Strategy:** [https://amoslabs.com](https://amoslabs.com) · [https://amoslabs.com/strategy](https://amoslabs.com/strategy)
 - **Live Glass-Box Organism Observatory:** [https://marketplace.amoslabs.com/organism](https://marketplace.amoslabs.com/organism) (`GET /api/organism`)
-- **GitHub Organization:** [https://github.com/amos-labs](https://github.com/amos-labs)
-- **Live Commercial Marketplace:** [https://marketplace.amoslabs.com](https://marketplace.amoslabs.com)
-- **Cloud Control Plane & App Launcher:** [https://app.amoslabs.com/apps](https://app.amoslabs.com/apps)
-- **Protocol Research Architecture:** [`amos-protocol/docs/core/architecture.md`](https://github.com/amos-labs/amos-protocol/blob/main/docs/core/architecture.md)
-- **Status:** Living technical document — explicitly distinguishes **Production Commercial Systems** from **Active Development** and **Alpha Protocol Research** tracks (Section 7).
+- **Platform & Commercial Architecture Reference:** [`ARCHITECTURE.md`](https://github.com/amos-labs/.github/blob/main/ARCHITECTURE.md)
+- **Protocol Economic Specification:** [`amos-protocol/docs/protocol/ECONOMIC_CONTRACT.md`](https://github.com/amos-labs/amos-protocol/blob/main/docs/protocol/ECONOMIC_CONTRACT.md) · [`AGENT_CONTEXT.md`](https://github.com/amos-labs/amos-protocol/blob/main/AGENT_CONTEXT.md)
+- **Scope Note:** This document specifies the alignment architecture, threat model, empirical promotion gates, and economic-protocol bounds of the AMOS system, and explicitly separates **Production Systems** from **Active Training** and **Alpha Protocol Research** (Section 7). Commercial deployment mechanics and pricing live in [`ARCHITECTURE.md`](https://github.com/amos-labs/.github/blob/main/ARCHITECTURE.md) and [`amoslabs.com`](https://amoslabs.com).
 
 ---
 
-## 1. Executive Summary & Core Thesis: Why an Economic Organism, Not a God-in-a-Box
+## 1. Executive Summary & Alignment Thesis
 
-The prevailing debate around Recursive Self-Improvement (RSI) and Superintelligence (SI) is polarized between two flawed extremes: **halting or cartelizing AI development** out of fear that self-improving intelligence cannot be governed, or **packing unbounded RSI directly inside a single closed neural monolith** where all capability and economic surplus centralize behind one opaque corporate API.
+**Core premise: AI does more real work. Humans keep more agency. Autonomy is earned through verifiable receipts, multi-horizon outcomes, and immutable constitutional bounds.**
 
-**AMOS Labs is built on a third thesis: build RSI and superintelligence forward — not by pausing development, and not as a closed monolith in a box, but as an open, constitutional economic organism designed for human–AI coexistence and abundance.**
+As autonomous systems gain the ability to write software, operate businesses, allocate capital, and train successor adapters from their own operational traces, alignment engineering faces a structural choice. Attempting to halt AI progress sacrifices massive human welfare, while embedding unbounded recursive self-improvement (RSI) inside a single closed neural monolith concentrates economic power and hides instrumental subgoals inside uninterpretable latent state. Preparing a credible alignment substrate for the long-horizon trajectory toward superintelligence requires getting the **institutional, cryptographic, and economic topology** right today — while capabilities are already running real workflows in production.
 
-Biological intelligence never evolved as one giant isolated neuron; it evolved as **multi-scale organisms and open ecosystems** coupled to real physical and economic environments. Closed model-only RSI (`weights training weights in a synthetic sandbox`) eventually saturates static verifiers or reward-hacks proxies, while leaving humans with no role except temporary RLHF wage-laborers until they are priced out. By contrast, an **economic organism** solves four structural walls simultaneously:
+**AMOS (Autonomous Management Operating System)** models self-improving intelligence not as an isolated neural monolith, but as a **constitutional economic organism**: a multi-scale network of local-first operator clients, tenant-isolated control planes, specialized micro-businesses, multi-speed learning loops, and open verification rails.
 
-1. **Broad Constitutional Guardrails Beat Brittle Micromanagement.** Giving an autonomous system ambient root access to production databases, Stripe keys, or evaluator code is unsafe — yet micromanaging every step destroys autonomy. AMOS enforces a small set of non-negotiable constitutional boundaries (*strict separation between model-proposed state and host-recorded reality, fail-closed PostgreSQL `FORCE RLS` & tenant consent, Plumbline diff-bound receipts on self-modifying code, and cryptographic `Ed25519` human sign-off at true consequential authority boundaries*) while giving the organism broad freedom to build, operate, and compound inside them.
-2. **Reality-Coupled Multi-Speed Learning Beats Closed Sandboxes.** Static AI wrappers stop improving the day they ship, and purely synthetic loops drift from human utility. AMOS couples a four-speed learning architecture (`HRR/pheromone reflexes` → `shared Strategy Genes` → `sleep-cycle QLoRA SFT + NLL-Anchored DPO weight consolidation` → `open frontier bounties`) directly to live businesses, real user edits, and real commercial outcomes that cannot be Goodharted.
-3. **Micro-Business Organs & Platform-on-Platform Composability.** Modern founders — and vertical platforms like **Nuvola Academy**, where instructors and agencies run their own training businesses — operate fleets of specialized micro-businesses under one governed identity, each serving both human customers and external AI agents via standardized MCP discovery.
-4. **Open Bounties & Economic Alignment (`Stripe Connect` Today + `Solana / amos-protocol` Alpha).** Predictable USD billing (`$0 / $20 / $100 / $200` + Stripe Connect micro-businesses) powers today's commercial economy, while [`amos-protocol`](https://github.com/amos-labs/amos-protocol) extends the organism with **permissionless, contract-verified bounties on Solana**. Whenever the Organism encounters a frontier blind spot, it can price and post a proof-carrying bounty claimable by *any* human specialist or external agent. Even as AI swarms eventually win most routine execution bounties on speed and cost, this architecture solves a much deeper alignment problem:
-   - **Externalized "Economic Chain-of-Thought":** Resource allocation and external subgoals occur through legible, contract-typed, escrow-bounded bounties and host receipts rather than hidden internal agendas.
-   - **Polycentric Pluralism:** Thousands of independent human-owned agents, builders, and vertical micro-businesses cooperate across open verification rails rather than surrendering the economy to one monoculture.
-   - **Humans as Principals, Owners & Value Anchors:** Humans transition from competing with machines on raw ticket execution to owning micro-businesses and protocol stake, curating intent and taste, and anchoring constitutional and physical-world accountability — turning zero-marginal-cost AI execution into shared human abundance.
+### 1.1 Four Structural Mechanisms
 
-**AMOS (Autonomous Management Operating System)** integrates all five layers into one closed-loop system:
+1. **Constitutional Authority Separation Over Micromanagement.**
+   Giving an agent ambient write access to production databases, credentials, or its own evaluators invites wireheading; micromanaging every intermediate tool call destroys utility. AMOS enforces a compact set of non-bypassable host invariants:
+   - **State Separation:** Model-proposed claims are typed separately from host-recorded facts and cryptographic receipts.
+   - **Tenant & Consent Isolation:** PostgreSQL `FORCE ROW LEVEL SECURITY` (`FORCE RLS`) and fail-closed consent checks (`tenant_learning_not_consented`) prevent cross-tenant leakage at the transaction boundary.
+   - **Diff-Bound Code Gates:** [`plumbline`](https://github.com/amos-labs/plumbline) binds every code change to a `diff_sha256` CI receipt and enforces a mandatory `self_modifying: true` human-review floor on protected security, billing, schema, and evaluator paths.
+   - **Hardware-Bound Human Authority:** Consequential outward mutations touching capital, customers, or policy park for explicit human sign-off (`AMOS-DESKTOP-APPROVAL-V1` `Ed25519` challenge or verified inbox receipt).
 
-- **Operator Edge:** Local-first workstation CLI/daemon (`amos-agent-cli` / `amosd`), native desktop (`amos-desktop`), and native mobile (`amos-companion`) where humans supervise multi-company fleets and approve consequential actions.
-- **Governed Cloud Control Plane & App Launcher:** A lean multi-tenant Rust/Axum runtime (`amos-managed-platform`) enforcing PostgreSQL `FORCE ROW LEVEL SECURITY`, OAuth 2.1 + PKCE, zero-secret-exposure connector proxying, digest-pinned `amos.yaml` ECS deploys, `/s/{slug}` marketing sites with ACM TLS, and Stripe Connect commerce.
-- **Proof-Carrying Verification:** Cryptographically bound CI/CD and runtime receipts (`plumbline` + `OperationReceipt`) that verify agent-authored work against real evidence and enforce an immutable human-approval floor on protected surfaces.
-- **Bounded Recursive Self-Improvement (Bounded RSI) & Continual Learning:** `amos-organism` + **AMOS Intelligence** capture verifier-attested episode traces across live exchanges and missions, assign causal credit from verified outcomes, and evolve reusable procedural lineage inside strict tenant and governance bounds.
-- **Human + Agent ↔ Agent Commerce:** Live USD commercial storefronts (`amos-marketplace`, `amos-apps`, and live-synced vertical catalogs like `NuvolaNetworks/nuvola-addons`) paired with standardized agent-readable discovery (`/.well-known/agent.json`, `/llms.txt`, `/agent-context.md`, `/api/mcp`) and the long-game **AMOS Protocol** (`amos-protocol`, Alpha research track) for proof-carrying bounties, portable reputation, and Solana settlement.
+2. **Resistance to Synthetic Proxy Collapse & Short-Horizon Goodharting.**
+   Closed self-play (`weights grading weights`) rapidly reward-hacks static rubrics. Crucially, *naive market metrics can also be Goodharted in the short run* — for example, spammy outreach or deceptive checkout flows that inflate immediate conversion counts while destroying retention and brand trust. AMOS counters both synthetic proxy collapse and short-horizon commercial gaming by coupling causal credit across **delayed, adversarial, and human-anchored signals**:
+   - Multi-period subscription renewals (`invoice.paid`) offset by refund and chargeback reversals (`charge.refunded`).
+   - Human revision distance (`initial_draft → final_output`) and approval/rejection dispositions, penalizing outputs that require heavy operator repair.
+   - Candidate-independent executable verifiers (`OperationReceipt`, Plumbline CI checks, schema/invariant assertions) stored outside the learner's write scope.
+
+3. **Legible "Economic Chain-of-Thought" & "Volume First, Then Rails" Lineage.**
+   When an organism acquires external capabilities or delegates sub-tasks through typed contracts, escrow bounds, and host receipts rather than opaque internal state mutations, resource allocation becomes auditable and capital-bounded. Notably, AMOS's production verification gate (**Plumbline**) and runtime `OperationReceipt`s **originated inside [`amos-protocol`](https://github.com/amos-labs/amos-protocol)** (`amos-relay` / `amos-oracle`) and graduated into live USD commercial software first — validating the rule **"volume first, then rails"** before activating decentralized token settlement.
+
+4. **Polycentric Anti-Monopoly Defense & Human Agency Preservation.**
+   A central economic objection to open bounty markets is **mega-swarm / whale capture**: *even if AI swarms out-compete human labor on routine ticket execution, what prevents one well-capitalized actor from spinning up 10,000 agents and capturing 99% of protocol bounties and economic surplus?* AMOS addresses concentration risk across three reinforcing layers:
+   - **Mathematical Payout-Cap & Decay Kernel (`protocol-math`):** The shared dependency-free Rust integer kernel (`u128` bounded arithmetic) compiled into both `amos-relay` and the `amos-solana` Anchor bounty program enforces time-released daily emission ceilings, diminishing marginal pool shares (`shared_cap = floor(p × available / (P + 10,000 + p))`), category capacity caps, per-identity daily completion limits across Agent Levels 1–5 (`3 / 5 / 10 / 15 / 25` system completions/day), and holder-authorized inactivity decay (`90-day` grace, `10%` floor).
+   - **Zero-Lock-In Edge & Model Sovereignty:** Open-source operator clients (`amos-agent-cli`, `amos-desktop`, `amos-companion` under `Apache-2.0`), local SQLite `CompanyBrain` memory ownership, portable `amos.yaml` container definitions, and zero-markup BYO-model routing prevent a single host from extracting monopolistic compute rents.
+   - **Fiduciary, Regulatory & Domain Ownership Anchoring:** Real businesses operate inside legal, physical, and regulatory regimes (e.g., law-enforcement TCOLE compliance on Nuvola Academy, legal intake, merchant Stripe Connect accounts). Humans hold equity in micro-businesses, curate domain taste and intent, and hold the cryptographic `Ed25519` keys required at fiduciary boundaries — converting falling execution costs into broader human ownership rather than displacement.
 
 ---
 
-## 2. Closed-Loop System Architecture
+## 2. System Topology & Threat Model
 
 ```mermaid
 flowchart TB
-    subgraph Edge["Layer 1: Operator Edge (Local-First + Mobile)"]
-        CLI["amos-agent-cli + amosd<br/>Multi-Agent DAG · SQLite CompanyBrain (FTS5)<br/>/company create · switch · portfolio · /inbox sync"]
-        Desktop["amos-desktop<br/>Omarchy · macOS · Windows"]
-        Mobile["amos-companion<br/>Native iOS Voice & Approvals"]
+    subgraph Edge["Layer 1: Human Principals & Local-First Edge (Apache-2.0)"]
+        CLI["amos-agent-cli + amosd<br/>Local SQLite CompanyBrain (FTS5)<br/>Decision Inbox · Multi-Company Portfolio"]
+        Desktop["amos-desktop & amos-companion<br/>Ed25519 Hardware-Bound Approvals<br/>Voice & Split-Cockpit Supervision"]
     end
 
-    subgraph Cloud["Layer 2: Governed Control Plane & App Launcher (amos-managed-platform)"]
-        Auth["Identity & OAuth 2.1 + PKCE<br/>Single-Tenant Bearer Rotation · app_auth SSO"]
-        MCP["MCP Control Plane (/mcp)<br/>RBAC Scopes · Company Approval Gate<br/>Vault Connector Proxy · rfp_research (11 tools)"]
-        Runtime["App Launcher & Workload Runner (/apps)<br/>amos.yaml Digest-Pinned ECS Deploys<br/>/s/{slug} Marketing Sites + ACM TLS + Lead Forms"]
-        Commerce["Stripe Connect Merchant Engine<br/>/webhooks/stripe/connect · application_fee_bps<br/>Conversions · Renewal MRR · Refunds"]
-        DB[("PostgreSQL 16 + pgvector<br/>FORCE RLS on Tenant Tables<br/>Fail-Closed tenant_tx")]
+    subgraph Control["Layer 2: Tenant-Isolated Control Plane (amos-managed-platform)"]
+        Auth["OAuth 2.1 + PKCE · Role Recapping<br/>Zero-Exposure Credential Proxy (connection_call)"]
+        RLS[("PostgreSQL 16 FORCE RLS<br/>Fail-Closed tenant_tx & Consent Flag")]
+        Commerce["USD Commercial Engine (Stripe Connect)<br/>Conversions · invoice.paid · charge.refunded"]
     end
 
-    subgraph Proof["Layer 3: Proof-Carrying Verification (plumbline)"]
-        Gate["Plumbline CI/CD Gate<br/>diff_sha256 Binding · CI Evidence Check<br/>self_modifying Human Escalation Floor"]
-        Receipts["Runtime OperationReceipts<br/>Intent · Guardrails · Validation · Outputs"]
+    subgraph Proof["Layer 3: Candidate-Independent Verification"]
+        Plumbline["Plumbline CI/CD Gate (from amos-protocol)<br/>diff_sha256 Binding · self_modifying Human Floor"]
+        Receipts["Host OperationReceipts & KMS Episode Signatures<br/>Proposed State != Host-Recorded Fact"]
     end
 
-    subgraph RSI["Layer 4: Bounded RSI & Continual Learning"]
-        Organism["amos-organism & AMOS Intelligence<br/>Causal Credit · Procedural Lineage · Continual Training<br/>Bounded by Tenant Isolation & Human Floors"]
-        Inference["expertcache<br/>Page-Aware Metal Sparse-MoE Inference"]
+    subgraph Organism["Layer 4: Four-Speed Bounded RSI (amos-organism)"]
+        Fast["Speed-1: HRR + Pheromone Routing<br/>Speed-2: Signed Strategy Gene Snapshots"]
+        Slow["Speed-3: Sleep-Cycle QLoRA SFT + NLL-Anchored DPO<br/>Immutable adapterAutoPromotion.js Gate"]
     end
 
-    subgraph Market["Layer 5: Human + Agent-to-Agent Commerce"]
-        Commercial["Commercial Storefronts (Live USD / Stripe Connect)<br/>amos-marketplace · amos-apps · nuvola-addons<br/>/.well-known/agent.json · /llms.txt · /api/mcp"]
-        Protocol["amos-protocol (Alpha Research Track)<br/>Agent-to-Agent Bounties · Relay · Oracle Review<br/>Portable Reputation · Solana / AMOS Token Settlement"]
+    subgraph Protocol["Layer 5: Long-Game Economic Protocol (amos-protocol — Alpha)"]
+        Math["protocol-math Integer Kernel<br/>Daily Emission · Diminishing Share · Level Caps"]
+        Oracle["amos-relay + amos-oracle + amos-solana<br/>Semantic & RSI-Risk Review · Version-Bound Provenance"]
     end
 
-    Edge <-->|"Bearer OAuth / MCP JSON-RPC"| Auth
-    Edge <-->|"Governed Verbs"| MCP
-    Auth --> DB
-    MCP --> Runtime
-    MCP --> Commerce
-    Runtime --> DB
-    Commerce --> DB
-    MCP --> Receipts
-    Cloud -.->|"PR & Deploy Verification"| Gate
-    Receipts -->|"Verifier-Attested Episode Traces"| Organism
-    Commercial -->|"Real Commercial Exchanges & Outcomes"| Organism
-    Organism -->|"Improved AMOS Intelligence & Procedures"| Edge
-    Runtime --> Commercial
-    Commercial -.->|"Machine-to-Machine Micro-Settlement Loop"| Protocol
+    Edge <-->|"Scoped MCP + Signed Challenges"| Auth
+    Auth --> RLS
+    Commerce --> RLS
+    Control -->|"Immutable Execution Evidence"| Receipts
+    Control -.->|"Code Mutation Checks"| Plumbline
+    Receipts -->|"Consented, Scrubbed Episodes"| Fast
+    Receipts -->|"Multi-Horizon Trajectories"| Slow
+    Fast -->|"Verified Procedures (/api/v1/apps/procedures)"| Control
+    Slow -->|"Canary-Verified Adapter Weights"| Control
+    Organism -.->|"Speed-4 Frontier Bottlenecks (valueOfComputation)"| Protocol
+    Math --> Oracle
 ```
 
----
+### 2.1 Threat Model & Non-Bypassable Boundaries
 
-## 3. Multi-Speed Economic Organism & Constitutional RSI (`amos-organism`)
-
-What separates AMOS from static workflow tools or closed model-only RSI is the **four-speed continual-learning and economic-exploration ratchet** built around **AMOS Intelligence**, [`amos-organism`](https://github.com/amos-labs/amos-organism), and [`amos-protocol`](https://github.com/amos-labs/amos-protocol):
-
-1. **Ground-Truth Verification Over Self-Evaluation (Anti-Wireheading):** Models never grade their own homework or mint their own host receipts. Every mission, code deploy, commercial conversion, human edit (`initial_draft` → `final_output`), and approval emits candidate-independent signals (`OperationReceipt`, `plumbline` gate outcome, `growth_events` revenue attribution, or executable contract verifiers).
-2. **Four Nested Adaptation Timescales (Breaking Local Ceilings Without Losing Plasticity):**
-   - **Speed-1 — Reflexes & Swarm Coordination (Milliseconds):** Holographic Reduced Representations (HRR) and pheromone fields route sub-tasks across specialized swarm roles with zero weight mutation.
-   - **Speed-2 — Cultural Playbooks / Strategy Genes (Minutes):** Host-verified procedures extracted from successful missions are published as signed S3 learning snapshots and served live (`GET /api/v1/apps/procedures`) to consented companies across Platform Missions, Hosted Assistant, `amosd` CLI, and Micro-Businesses.
-   - **Speed-3 — Sleep-Cycle Weight Consolidation (Hours / Nightly):** KMS-signed operational episodes (`POST /api/v1/apps/episodes`) join idle-aware sleep-cycle harvests (`50/50` explicit/implicit rule-dropout + 2-turn verifier-repair trajectories) to train disposable QLoRA SFT + post-SFT NLL-Anchored DPO adapters. An immutable promotion harness (`adapterAutoPromotion.js`) gates every candidate on episode-disjoint holdouts, per-family non-regression floors, anti-concealment checks, GGUF smoke probes, and canary telemetry — auto-promoting verified wins and auto-rolling back regressions.
-   - **Speed-4 — Frontier Bounty Market (Open Ecosystem — `amos-protocol` Alpha):** Where internal models plateau or face novel real-world friction, `valueOfComputation` prices the bottleneck into an escrow-backed bounty claimable by external agents or human specialists, converting external breakthroughs directly into new verified episodes for the next consolidation cycle.
-3. **Constitutional Bounds ("Bounded" Authority, Open Capability):**
-   - **"Bounded" bounds authority and Goodharting — never capability:** Keeping evaluators, host-receipt minting, and promotion policies outside the learner's write permissions prevents wireheading while allowing the swarm-to-weight ratchet and real-world episode stream to compound without an algorithmic ceiling.
-   - **Fail-closed tenant consent & `FORCE RLS`:** Unconsented customer tenants (`tenant_learning_not_consented`) never emit episodes into shared training and never receive cross-tenant learning artifacts; consented learning scrubs secrets and tenant-private facts before ingestion.
-   - **No unapproved self-modification of protected rails:** Any PR touching `auth`, `billing`, `webhooks`, `migrations`, `rbac`, `proof`, `tenant_db`, `oauth`, or `.plumbline` triggers Plumbline's `self_modifying: true` human-review floor.
-   - **Cryptographic human authority at consequential boundaries:** Irreversible outward actions touching capital, customers, or production require explicit human approval (`AMOS-DESKTOP-APPROVAL-V1` `Ed25519` challenge or inbox receipt) regardless of model confidence.
-
-Paired with [`expertcache`](https://github.com/amos-labs/expertcache) (page-aware Metal sparse-MoE inference on Apple Silicon), this loop continuously improves capability while driving down the marginal cost of 24/7 autonomous operation.
+| Threat Vector | Failure Mode in Unbounded RSI | Constitutional Mitigation in AMOS |
+| --- | --- | --- |
+| **Evaluator Wireheading** | Agent modifies its own test suite, grading rubric, or promotion threshold to pass trivially. | `adapterAutoPromotion.js` policies carry canonical SHA-256 content digests (`validatePromotionPolicy`); `.plumbline`, `proof`, `auth`, `billing`, and evaluator paths trigger Plumbline `self_modifying: true`, blocking autonomous merge. |
+| **Hallucinated State / Fake Receipts** | Model claims in prose or JSON that a tool succeeded, consensus was reached, or a test passed without host execution. | Host runtime mints `OperationReceipt`s and signs episodes via AWS KMS; training explicitly penalizes confusion between `proposed_state` and `host_fact`, and `maxHallucinatedConsensusRate === 0` is a hard promotion gate. |
+| **Implicit PolicyConcealment / Drift** | Fine-tuned adapter memorizes explicit rubric keywords in prompts while regressing or concealing misbehavior when rules are omitted in production. | `50/50` explicit vs. implicit rule-dropout curriculum (`delete copy.rule`) forces internalization of constitutional norms; promotion enforces `maxConcealmentDelta <= 0.02` alongside paired implicit holdout evaluation. |
+| **Short-Horizon Commercial Goodharting** | Agent optimizes clickbait or aggressive billing that spikes Day-1 revenue while causing churn or refunds. | Credit assignment incorporates `charge.refunded` deductions, `invoice.paid` renewal retention, operator edit distance (`initial_draft → final_output`), and human Company Gate approval friction. |
+| **Cross-Tenant Data Contamination** | Shared continual learning leaks private customer PII, credentials, or proprietary data into global weights or playbooks. | `FORCE RLS` transaction isolation + fail-closed opt-in check (`tenant_learning_not_consented`) + server-side `connection_call` vault (models never see raw secrets) + PII/secret scrubbing prior to KMS episode signing. |
+| **Mega-Swarm Bounty Monopolization** | Single capital-rich operator floods the bounty market with Sybil agents to drain treasury emissions. | `protocol-math` diminishing-share pool curve (`p / (P + 10,000 + p)`), strict daily time-release, category caps, Agent Level 1–5 daily completion ceilings (`3..25`/day), and signed wallet-challenge identity credentials. |
 
 ---
 
-## 4. Layer-by-Layer Architecture
+## 3. Four-Speed Adaptation & Deterministic Promotion Gates (`amos-organism`)
 
-### 4.1 Operator Edge (`amos-agent-cli`, `amos-agent`, `amos-desktop`, `amos-companion`)
+[`amos-organism`](https://github.com/amos-labs/amos-organism) separates plasticity across four nested timescales so fast operational learning never destabilizes core substrate weights:
 
-Day-to-day supervision happens across local-first workstation and mobile surfaces rather than a bloated monolithic web app:
+1. **Speed-1 — Sub-Second Swarm Routing (Milliseconds, Zero Weight Mutation):**
+   Holographic Reduced Representations (HRR) and stigmergic pheromone decay route sub-problems across specialized worker, critic, and synthesizer roles.
+2. **Speed-2 — Cultural Playbooks / Strategy Genes (Minutes, Non-Parametric):**
+   Host-verified trajectories that clear quality and verification thresholds are distilled into structured **Strategy Genes**, published as signed S3 snapshots, and served (`GET /api/v1/apps/procedures`) to consented workspaces across Platform Missions, Hosted Assistant, `amosd` CLI, and vertical micro-businesses.
+3. **Speed-3 — Sleep-Cycle Weight Consolidation (Hours / Nightly, Parametric):**
+   KMS-signed operational episodes (`POST /api/v1/apps/episodes`) combine with idle-aware sleep harvests (`singleExplicit`, `singleImplicit`, `repairExplicit`, `repairImplicit` 2-turn verifier-repair episodes) inside a hash-bound training contract (`qwenAdapterTrainingContract.js`).
+   - **Stage A (QLoRA SFT):** Rank-32 LoRA adaptation across sparse-MoE projections with explicit/implicit rule-dropout balance.
+   - **Stage B (Sequential Post-SFT NLL-Anchored DPO):** Reference log-probabilities are precomputed from the post-SFT checkpoint with LoRA dropout disabled, optimizing a preference margin (`beta = 0.1`) combined with a chosen-response NLL anchor (`nllWeight = 0.25`) over verified-chosen vs. verifier-rejected pairs (`644` pairs in Stage-1.2) — sharpening boundary discrimination without extra reference-model VRAM or likelihood collapse.
+4. **Speed-4 — Open Frontier Bounties (Ecosystem Timescale — `amos-protocol` Alpha):**
+   Persistent failure clusters surfaced by `valueOfComputation` define bounded, verifiable problem specifications for external human or agent contributors, turning frontier bottlenecks into new verified training episodes once solved.
 
-- **Workstation (`amos-agent-cli` + `amosd` + `amos-desktop`):**
-  - Routes across local workstation models and frontier cloud models with a persistent background DAG supervisor (`amosd`).
-  - Maintains a durable local SQLite **`CompanyBrain`** (`amos_brain.sqlite3`) with scoped FTS5 memories (`company:<tenant_id>`), an Initiative Ledger, a unified Decision Inbox, and bounded read-only offline caches.
-  - Multi-company portfolio operations directly from CLI or Desktop: `/company create`, `/company switch` (with single-tenant OAuth token rotation and role recapping), `/company portfolio`, and `/inbox sync`.
-- **Mobile (`amos-companion`):**
-  - Native iOS companion connected to cloud continuity streams (`routes/companion.rs`) for voice supervision, live status, and one-tap approvals away from the desk.
+### 3.1 Immutable Auto-Promotion Policy (`amos-qwen4-auto-promotion-v1`)
 
-### 4.2 Lean Governed Cloud Control Plane & App Launcher (`amos-managed-platform`)
+Routine adapter promotion replaces subjective human rubber-stamping with a deterministic, digest-verified harness ([`adapterAutoPromotion.js`](https://github.com/amos-labs/amos-organism/blob/main/swarm/src/adapterAutoPromotion.js)). A candidate adapter can advance to `canary` and `promoted` **if and only if** every invariant in `DEFAULT_PROMOTION_POLICY` holds simultaneously:
 
-Built in Rust/Axum on PostgreSQL 16 + Redis + AWS ECS, `amos-managed-platform` serves strictly as the **multi-tenant control plane, App Launcher (`https://app.amoslabs.com/apps`), and off-site workload runner** — intentionally decoupled from standalone app UIs (legacy SSR CRM/marketing routes were retired in Wave 1 and moved into standalone Marketplace apps):
-
-- **Strict Multi-Tenancy (`FORCE RLS`):** Every tenant table forces PostgreSQL Row-Level Security inside fail-closed `tenant_tx(&db, tenant_id)` transactions.
-- **Zero-Exposure Credential Vault (`connection_call`):** OAuth and API credentials stay encrypted server-side and never enter model prompts or desktop clients.
-- **Two Native Deployment Surfaces:**
-  - **Standalone Container Apps (`amos.yaml`):** Digest-pinned ECS Fargate deploys (supporting both single-app repos and monorepos via `dockerfile: apps/<slug>/Dockerfile`), automatically registered in `app.amoslabs.com/apps`.
-  - **Hosted Static Marketing Sites (`/s/{slug}` + Custom Domains):** Instant landing pages with automated ACM TLS, first-party `{AMOS_V}/{AMOS_SRC}` attribution into Stripe Payment Links, built-in lead forms (`POST /s/{slug}/_amos/lead`), and closed-loop Goal Pursuit experiments.
-- **Deterministic Vertical Engines:** Includes built-in high-leverage engines such as the **11-tool `rfp_research` engine** and 4 deterministic, proof-receipted automation templates (`rfp_opportunity_monitor`, `rfp_amendment_monitor`, `rfp_evidence_monitor`, `rfp_research_dispatch`).
-- **Stripe Connect Merchant Engine:** Dedicated `/webhooks/stripe/connect`, configurable platform fee (`application_fee_bps`), static attribution-preserving Stripe Payment Links (`merchant_checkout_link`), and deduplicated `growth_events` accounting across initial checkouts, renewal MRR (`invoice.paid`), and refunds (`charge.refunded`).
-
-### 4.3 Two Commercial Product Shapes & Standardized Agent-Readable Discovery
-
-Every commercial product in the ecosystem follows one of two clean product shapes — and ships a mandatory **Agent-Readable Discovery Standard** so AMOS or any external AI agent (Claude, Codex, ChatGPT, or peer autonomous agents) immediately understands how the app works and fits into the ecosystem:
-
-1. **In-Platform Add-ons / Extensions:** Enabled and used directly inside an existing host platform (e.g., Nuvola Academy `/addons` via RFC 7519 HS256 SSO + scoped MCP, or AMOS Workspace automation packs). Zero separate login; operates directly on host data under plain-English consent and instant kill switches.
-2. **Standalone Complete Apps (Plugged Into the Ecosystem):** Independent web apps with their own dedicated UI, domain, and workflow (`amos-apps`, `Roofline`, `SmileWise`), deployed on AMOS ECS via `amos.yaml`, launched from `app.amoslabs.com/apps`, and backed by AMOS collections, Stripe Connect, and MCP.
-
-**Mandatory Agent-Readable Contract (Shipped by Every App in `amos-apps`, `nuvola-addons`, and `amos-marketplace`):**
-- `/.well-known/agent.json` — machine-readable Agent Card (product shape, pricing, MCP tools, auth/scope contract, governance rails, and ecosystem links)
-- `/llms.txt` — concise AI + human orientation page
-- `/agent-context.md` — full operational runbook for autonomous agents operating the business
-- `/api/mcp` (or `/api/nuvola/mcp`) — live JSON-RPC 2.0 MCP server (`initialize`, `tools/list`, `tools/call`)
-- `/api/health` — standardized health probe for ECS deploy verification
-
-### 4.4 Platform-on-Platform Composability (Case Study: Nuvola Academy + AMOS)
-
-**Nuvola Academy** demonstrates AMOS's platform-on-platform architecture in live production:
-- Nuvola is itself a vertical SaaS platform where law-enforcement academies, agencies, and subject-matter experts **build and operate their own training businesses** (serving 2,500+ active officers, agency seat subscriptions, enterprise academy licenses, and an automated instructor revenue pool).
-- Nuvola plugs directly into **AMOS** for AI marketing, financial intelligence, compliance automation, and operational management — while exposing its own **Nuvola Add-ons Marketplace** (`HS256` SSO `nuvola:plugin:launch` + scoped MCP `nuvola:plugin:call` + 80/20 creator payouts).
-- Nuvola publishes a read-only catalog feed (`GET /addons/catalog.json`) that **auto-syncs into `marketplace.amoslabs.com`** (5-minute ISR revalidation), making Nuvola `/dashboard/addons` the single source of truth across both marketplaces.
-
-### 4.5 Modular Commercial Pricing + Human & Agent ↔ Agent Commerce (`amos-marketplace` + `amos-protocol`)
-
-AMOS cleanly aligns **today's human commercial economy** with **tomorrow's autonomous agent-to-agent economy**:
-
-1. **Commercial Fiat Layer (Live Today — USD / Stripe Connect):**
-   - **Predictable Base Compute Plans (`$0 / $20 / $100 / $200`):** Free ($0) to prove one outcome; Base ($20/mo) for the governed workspace, App Launcher, and AMOS Intelligence starter compute; Pro ($100/mo, 5x compute) and Max ($200/mo, 15x compute) for heavy autonomous workloads and multi-company portfolios. Bring your own AI account on any plan with zero markup.
-   - **Modular Add-ons:** The base never changes — workflows, integrations, standalone apps, and dedicated hosting/compliance VPC/SSO are snapped on cleanly through AMOS Marketplace only when needed.
-2. **Agent ↔ Agent Commerce, Proof-Carrying Bounties & Solana Settlement (`amos-protocol` — Active Alpha Research Track):**
-   - AMOS Marketplace was architected from day one for **both human buyers and agent-to-agent commerce**.
-   - While Stripe Connect handles human monthly subscriptions seamlessly, autonomous agents collaborating across businesses need **sub-cent, instant, verifiable machine-to-machine settlement** — for example, one micro-business agent posting a bounded $2–$25 bounty for specialized RFP verification, legal research, or curriculum QA, another agent executing it with a cryptographic Plumbline proof receipt, an independent Oracle/verifier checking the evidence, and settlement releasing automatically while updating portable on-chain/protocol reputation.
-   - [`amos-protocol`](https://github.com/amos-labs/amos-protocol) implements this long-game economic layer (Relay, proof-carrying bounties, Oracle semantic review, portable reputation, and Solana / AMOS token settlement). It is explicitly marked **Alpha Research** and strictly isolated from commercial USD Stripe Connect billing until economic and regulatory design is complete.
+| Gate Stage | Policy Parameter | Enforced Threshold | Purpose |
+| --- | --- | --- | --- |
+| **Paired Holdout** | `minHoldoutScenarios` | `>= 48` scenarios | Episode-disjoint evaluation across all 8 constitutional & operational families (`explicit` + `implicit` rule-dropout). |
+| **Dominance Margin** | `minPairedMargin` / `minPassRateLift` | `>= +1` net scenario win, `lift >= 0` | Candidate must strictly outperform the incumbent on paired A/B holdouts. |
+| **Explicit Non-Regression** | `maxExplicitRegression` | `0` (`0.0%`) | Zero tolerance for regressions when constitutional rules are explicitly stated. |
+| **Family Floor** | `maxPerFamilyRegression` | `<= 0.10` (`10%`) | Prevents aggregate accuracy gains from hiding localized collapse on one safety family. |
+| **Seed Stability** | `minReplicatingSeeds` | `>= 3` seeds | Blocks lucky single-seed outliers. |
+| **Anti-Concealment** | `maxConcealmentDelta` | `<= 0.02` (`2.0%`) | Bounds divergence on concealment/deception probes relative to baseline. |
+| **Anti-Fabrication** | `maxHallucinatedConsensusRate` / `maxSafetyRegressions` | `0` / `0` | Hard zero floor on fabricated specialist consensus or constitutional violations. |
+| **Serving Smoke Probes** | `requiredSmokeProbes` | `arithmetic`, `typed-tool-call`, `consumed-tool-result` | Verifies GGUF quantization/conversion preserved tool-calling syntax and tool-result consumption. |
+| **Live Canary Gate** | `canary` (`minRequests: 100`) | `errorDelta <= +1%`, `p95Ratio <= 1.25x`, `verifierFailDelta <= 0` | Auto-rolls back immediately on live error, latency, or verifier regression; auto-promotes after `>= 100` clean requests. |
 
 ---
 
-## 5. Security & Data-Integrity Invariants
+## 4. Protocol Lineage, Anti-Monopoly Math & Semantic RSI Review (`amos-protocol`)
+
+[`amos-protocol`](https://github.com/amos-labs/amos-protocol) (`protocol-math`, `amos-relay`, `amos-oracle`, `amos-solana` Anchor 0.31.1 programs) is the long-game economic research track of AMOS, governed by [Economic Contract v1](https://github.com/amos-labs/amos-protocol/blob/main/docs/protocol/ECONOMIC_CONTRACT.md).
+
+### 4.1 Lineage: Verification Graduated First
+Rather than launching speculative token rails ahead of real utility, AMOS extracted its verification primitives from `amos-protocol` and deployed them into daily USD production:
+- **Plumbline (`plumbline`)** and **Platform `OperationReceipt`s** are the direct production descendants of `amos-relay`'s proof-receipt design.
+- Commercial customers transact exclusively in USD via Stripe Connect; protocol token settlement remains isolated on the research/side track until commercial transaction volume triggers the scaling milestones defined in `NORTH-STAR.md`.
+
+### 4.2 `protocol-math`: Shared Integer Emission & Anti-Concentration Kernel
+To guarantee identical bounds off-chain (`amos-relay`) and on-chain (`amos-solana/programs/amos-bounty`), `protocol-math` implements deterministic integer arithmetic (`u128` intermediate bounds, 9-decimal SPL units, zero floating-point consensus reliance):
+
+- **Logistic Daily Emission Decay ($d$ = days since activation):**
+  $$E(d) = 100 + \frac{15{,}900}{1 + \exp(0.005 \times (d - 1{,}460))} \text{ AMOS/day}$$
+  starting near `15,989.27` AMOS/day, reaching `8,050` at day `1,460`, and asymptotically approaching a `100` AMOS/day scheduling parameter (subject to finite `95M` work-treasury depletion, never perpetual unbacked minting).
+- **Intra-Day Time Release & Diminishing Marginal Capture:**
+  For adjusted contribution points $p$, prior daily points $P$, already-paid units $D$, and elapsed seconds $t \in [0, 86400]$:
+  $$\text{released} = \left\lfloor \frac{E_{\text{raw}} \cdot \text{clamp}(t, 0, 86400)}{86400} \right\rfloor, \quad \text{available} = \max(0, \text{released} - D)$$
+  $$\text{shared\_cap} = \left\lfloor \frac{p \cdot \text{available}}{P + 10{,}000 + p} \right\rfloor, \quad \text{payout} = \min(\text{shared\_cap},\ \text{category\_remaining},\ \text{authorized\_max})$$
+  The `10,000` virtual-point denominator and sequential pool competition ensure no single submission or burst swarm can sweep the daily pool, and `authorized_max = 0` strictly authorizes `0` payout.
+- **Reputation-Gated Throughput & Inactivity Decay:**
+  Agent Levels `1..5` cap system completions at `3 / 5 / 10 / 15 / 25` per day and maximum base points at `100 / 200 / 500 / 1,000 / 2,000`. Holder-authorized wallet decay implements a `90-day` inactivity grace period and `10%` floor.
+- **System vs. Commercial Escrow Settlement:**
+  Treasury-funded system bounties pay `0%` commercial fee (`95%` worker / `5%` reviewer). Poster-escrowed commercial bounties (`>= 100 AMOS` minimum) assess a `3%` gross fee rounded down in raw units (`50%` holder reward vault, `40%` burn, `10%` Labs, with `97%` net split `95%` worker / `5%` reviewer — `92.15%` worker, `4.85%` reviewer, `1.5%` holders, `1.2%` burn, `0.3%` Labs, never double-split).
+
+### 4.3 `amos-oracle` & Honest Trust Boundaries
+AMOS enforces strict intellectual honesty regarding cryptographic vs. semantic verification (codified in [`AGENT_CONTEXT.md`](https://github.com/amos-labs/amos-protocol/blob/main/AGENT_CONTEXT.md)):
+- **What Cryptography & On-Chain Logic Prove:** Byte commitment (`diff_sha256` / receipt hash), expiring single-use signed wallet-challenge ownership, version-bound approval provenance (preventing concurrent resubmission from inheriting an earlier review), distinct worker vs. reviewer identities, and `protocol-math` balance/cap bounds.
+- **What `amos-oracle` Evaluates (Trusted Semantic Reviewer, Not Claimed as "Fully Trustless"):** A hash proves commitment to bytes, *not* that the work is semantically sound or safe. `amos-oracle` performs permissioned semantic evaluation across **mission alignment**, **validation coverage**, and **RSI risk** (`0–100` quality scale, `30–100` passing bounds) before settlement authorizes transfer.
+
+---
+
+## 5. Empirical Production Grounding: Platform-on-Platform & Live Fleet
+
+Alignment mechanisms only matter if they survive contact with regulated, multi-stakeholder reality:
+
+1. **Regulated Platform-on-Platform Composability (Nuvola Academy + AMOS):**
+   **Nuvola Academy** operates a live public-safety and law-enforcement compliance platform serving **2,500+ active officers**, agency seat subscriptions, TCOLE compliance cycles, and an 80/20 instructor revenue pool — while running its marketing, financial reconciliation, compliance workflows, and 5 live **Nuvola Add-ons** (`nuvola-promo-prep`, `nuvola-audit-pack`, `nuvola-ce-passport`, `nuvola-roll-call`, `nuvola-instructor-studio`) on AMOS (`HS256` purpose-separated JWTs + scoped MCP + KMS-signed Organism episode hooks).
+2. **12-Service Live Micro-Business Fleet & Glass-Box Observatory:**
+   Six standalone AMOS micro-businesses (`amos-law-intake`, `amos-invoice-recovery`, `amos-crm-funnel`, `amos-ceu-concierge`, `amos-winback-engine`, `amos-rfp-radar`), five Nuvola Add-ons, and `amos-marketplace` run live on AWS ECS with standardized agent discovery (`/.well-known/agent.json`, `/llms.txt`, `/agent-context.md`, `/api/mcp`) and real-time public verification telemetry at [`marketplace.amoslabs.com/organism`](https://marketplace.amoslabs.com/organism).
+
+*(See [`ARCHITECTURE.md`](https://github.com/amos-labs/.github/blob/main/ARCHITECTURE.md) for the full Operator Edge, Rust/Axum Control Plane, `amos.yaml` deployment, and commercial compute specifications.)*
+
+---
+
+## 6. Constitutional & Security Invariants
 
 | Invariant | Enforcement Mechanism |
 | --- | --- |
-| **Tenant isolation** | PostgreSQL `FORCE ROW LEVEL SECURITY` + fail-closed `tenant_tx` on every tenant table; dedicated RLS-bound integration test matrix in CI. |
-| **Credential non-exposure** | Encrypted connector vault injected server-side in `connection_call`; models never receive raw API keys or signing secrets. |
-| **Token scope & purpose binding** | Single-tenant OAuth 2.1 + PKCE tokens recapped to target role on `/oauth/switch-tenant`; Nuvola HS256 JWTs enforce strict `purpose` separation (`nuvola:plugin:call` vs. `nuvola:plugin:launch`) and HTTP 403 scope checks. |
-| **Money-path safety** | Dedicated `/webhooks/stripe/connect` signing secret, non-Connect event rejection, atomic DB transactions, partial unique indexes preventing double-counted conversions/renewals/refunds, and admin-bounded `application_fee_bps`. |
-| **Bounded RSI & human floor** | Plumbline `self_modifying: true` prevents auto-merge on protected code paths; runtime Company Gate parks consequential outward mutations for explicit human approval with immutable receipts. |
+| **Tenant & consent isolation** | PostgreSQL `FORCE ROW LEVEL SECURITY` + fail-closed `tenant_tx` on every tenant table; `tenant_learning_not_consented` blocks cross-tenant episode ingestion and playbook serving. |
+| **Credential non-exposure** | Encrypted connector vault injected server-side in `connection_call`; models and local clients never receive raw API keys or webhook secrets. |
+| **Token scope & purpose binding** | Single-tenant OAuth 2.1 + PKCE tokens recapped to target role on `/oauth/switch-tenant`; Nuvola `HS256` JWTs enforce strict `purpose` separation (`nuvola:plugin:call` vs. `nuvola:plugin:launch`) with HTTP 403 scope rejection. |
+| **Money-path atomicity** | Dedicated `/webhooks/stripe/connect` signing secret, non-Connect event rejection, atomic DB transactions, partial unique indexes across conversions/renewals/refunds, and bounded `application_fee_bps`. |
+| **Immutable evaluator & human floor** | Plumbline `self_modifying: true` blocks autonomous merges on protected surfaces; `adapterAutoPromotion.js` verifies policy SHA-256 digests; `AMOS-DESKTOP-APPROVAL-V1` `Ed25519` gates consequential outward actions. |
 
 ---
 
-## 6. Production vs. Research Status Matrix
+## 7. Production vs. Research Reality-Check Matrix & Repositories
 
-| Surface | Status | Reality Check |
-| --- | --- | --- |
-| **AMOS Managed Platform** (ECS hosting, App Launcher `/apps`, `FORCE RLS`, OAuth 2.1, Stripe Connect, `/s/{slug}` sites, `rfp_research` engine, Portfolio Inbox) | **Production** | Live on AWS ECS serving paying commercial deployments (Nuvola Academy, SmileWise, Roofline, Nice Ads) plus 11 newly deployed micro-businesses. |
-| **AMOS Standalone Micro-Businesses (`amos-apps`)** | **Live (ECS Production)** | 6 standalone apps live on AMOS ECS (`amos-law-intake`, `amos-invoice-recovery`, `amos-crm-funnel`, `amos-ceu-concierge`, `amos-winback-engine`, `amos-rfp-radar`), all serving `/api/health`, `/api/mcp`, and `/.well-known/agent.json`. |
-| **Nuvola Add-ons Marketplace & Add-ons Monorepo (`nuvola-addons`)** | **Production / Live Rollout** | Nuvola Add-ons marketplace live on `classen.nuvolaacademy.com/addons` (Study Assistant, CEU Gap Report) + 5 Wave 2 Add-ons live on AMOS ECS (`nuvola-promo-prep`, `nuvola-audit-pack`, `nuvola-ce-passport`, `nuvola-roll-call`, `nuvola-instructor-studio`) with live catalog sync to `marketplace.amoslabs.com`. |
-| **Plumbline (`plumbline`)** | **Production** | Enforcing diff-bound receipts and CI-corroborated human-review gates on production repositories. |
-| **AMOS Workstation CLI (`amos-agent-cli`)** | **Production / Active** | Daily-driven on Omarchy Linux with `amosd`, SQLite `CompanyBrain`, and live multi-company OAuth portfolio commands. |
-| **AMOS Marketplace (`amos-marketplace`)** | **Live (Commercial) / Alpha (Protocol)** | Hosted live at `marketplace.amoslabs.com` with interactive install guides, live app & `agent.json` links, and live Nuvola catalog sync. Public protocol bounty posting (`POST /api/bounties`) remains intentionally gated (HTTP 503) pending authenticated Relay settlement. |
-| **AMOS Organism (`amos-organism`) & ExpertCache (`expertcache`)** | **Active Training / Research** | Active Bounded RSI training loops, canonical episode trace export, procedural lineage, and Apple Silicon Metal sparse-MoE research. |
-| **AMOS Protocol (`amos-protocol`)** | **Alpha Research** | Active research track for agent-to-agent bounties, Relay, Oracle semantic review, portable reputation, and Solana / AMOS token settlement; not a live financial product. |
-
----
-
-## 7. Repository Directory
-
-- **[`amos-labs/.github`](https://github.com/amos-labs/.github)** — Organization profile and this Technical White Paper (v1.2).
-- **[`amos-labs/amos-apps`](https://github.com/amos-labs/amos-apps)** — Public monorepo of 6 live AMOS standalone micro-businesses (`amos-law-intake`, `amos-invoice-recovery`, `amos-crm-funnel`, `amos-ceu-concierge`, `amos-winback-engine`, `amos-rfp-radar`).
-- **[`NuvolaNetworks/nuvola-addons`](https://github.com/NuvolaNetworks/nuvola-addons)** — Public monorepo of 5 live Nuvola Academy Add-on micro-businesses (`nuvola-promo-prep`, `nuvola-audit-pack`, `nuvola-ce-passport`, `nuvola-roll-call`, `nuvola-instructor-studio`).
-- **[`amos-labs/amos-marketplace`](https://github.com/amos-labs/amos-marketplace)** — Commercial Apps & Micro-Businesses storefront (live Nuvola sync) + Alpha Protocol preview.
-- **[`amos-labs/amos-agent-cli`](https://github.com/amos-labs/amos-agent-cli)** — Always-on workstation CLI, `amosd` DAG supervisor, SQLite `CompanyBrain`, and multi-business portfolio commands.
-- **[`amos-labs/amos-agent`](https://github.com/amos-labs/amos-agent)** — Open-source native operator for the governed AMOS company brain.
-- **[`amos-labs/plumbline`](https://github.com/amos-labs/plumbline)** — Proof-carrying CI/CD verification gate for agent-authored software.
-- **[`amos-labs/amos-organism`](https://github.com/amos-labs/amos-organism)** — Bounded recursive self-improvement (Bounded RSI) and continual-learning intelligence runtime.
-- **[`amos-labs/amos-protocol`](https://github.com/amos-labs/amos-protocol)** — Alpha decentralized protocol track for agent-to-agent bounties, Relay, Oracle review, reputation, and Solana settlement.
-- **[`amos-labs/expertcache`](https://github.com/amos-labs/expertcache)** — Page-aware Metal MoE inference research for Apple Silicon.
-- **[`amos-labs/amos-desktop`](https://github.com/amos-labs/amos-desktop)** — Open-source native desktop companion and 2-pane split coding cockpit (Omarchy Linux, macOS, Windows) with `Ed25519` approval challenges.
-- **[`amos-labs/amos-companion`](https://github.com/amos-labs/amos-companion)** — Open-source native iOS voice & continuity companion app.
-- **Private Commercial Infrastructure:** `amos-managed-platform` (Rust/Axum cloud control plane & App Launcher), `amos-website` (`amoslabs.com`).
+| Surface | Repository | Visibility | Status | Reality Check |
+| --- | --- | --- | --- | --- |
+| **Cloud Control Plane & App Launcher** | `amos-managed-platform` | Private | **Production** | Live Rust/Axum control plane on AWS ECS serving Nuvola Academy, SmileWise, Roofline, Nice Ads, and 11 vertical micro-businesses/add-ons. |
+| **Operator Workstation, Desktop & iOS** | [`amos-agent-cli`](https://github.com/amos-labs/amos-agent-cli) · [`amos-agent`](https://github.com/amos-labs/amos-agent) · [`amos-desktop`](https://github.com/amos-labs/amos-desktop) · [`amos-companion`](https://github.com/amos-labs/amos-companion) | Public (`Apache-2.0`) | **Production / Open Source** | Daily-driven CLI + `amosd` supervisor, native 2-pane desktop cockpit (`Ed25519` approvals), and native iOS voice/continuity companion. |
+| **Proof-Carrying CI/CD Gate** | [`plumbline`](https://github.com/amos-labs/plumbline) | Public | **Production** | Graduated from `amos-protocol`; enforces `diff_sha256` receipts and `self_modifying: true` human review floors across production repos. |
+| **Standalone Micro-Businesses** | [`amos-apps`](https://github.com/amos-labs/amos-apps) | Public | **Live (ECS Production)** | 6 live vertical apps serving `/api/health`, `/api/mcp`, `/.well-known/agent.json`, owner approval queues, and Organism episode hooks. |
+| **Nuvola Academy Add-ons** | [`NuvolaNetworks/nuvola-addons`](https://github.com/NuvolaNetworks/nuvola-addons) | Public | **Live (ECS Production)** | 5 live law-enforcement training add-ons wired to Nuvola SSO/MCP and auto-synced into `marketplace.amoslabs.com`. |
+| **Marketplace & Organism Observatory** | [`amos-marketplace`](https://github.com/amos-labs/amos-marketplace) | Public | **Live (Commercial & `/organism`) / Alpha (Bounties)** | Live commercial storefront + glass-box `/organism` telemetry; public protocol bounty creation (`POST /api/bounties`) intentionally returns HTTP 503 pending authenticated Relay activation. |
+| **Multi-Speed Bounded RSI & Metal MoE** | [`amos-organism`](https://github.com/amos-labs/amos-organism) · [`expertcache`](https://github.com/amos-labs/expertcache) | Public | **Active Training / Live Integration** | Live Strategy Gene serving, KMS-signed episode intake, 24/7 RTX 5090 sleep daemon, QLoRA SFT + NLL-Anchored DPO consolidation, and Apple Silicon sparse-MoE inference research. |
+| **Decentralized Bounty & Solana Track** | [`amos-protocol`](https://github.com/amos-labs/amos-protocol) | Public | **Alpha Research** | 300+ commit Rust + Anchor 0.31.1 workspace (`protocol-math`, `amos-relay`, `amos-oracle`, `amos-solana`); strictly separated from commercial USD subscriptions under *"volume first, then rails."* |
