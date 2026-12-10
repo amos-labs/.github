@@ -42,6 +42,12 @@ As autonomous systems gain the ability to write software, operate businesses, al
    - **Zero-Lock-In Edge & Model Sovereignty:** Open-source operator clients (`amos-agent-cli`, `amos-desktop`, `amos-companion` under `Apache-2.0`), local SQLite `CompanyBrain` memory ownership, portable `amos.yaml` container definitions, and zero-markup BYO-model routing prevent a single host from extracting monopolistic compute rents.
    - **Fiduciary, Regulatory & Domain Ownership Anchoring:** Real businesses operate inside legal, physical, and regulatory regimes (e.g., law-enforcement TCOLE compliance on Nuvola Academy, legal intake, merchant Stripe Connect accounts). Humans hold equity in micro-businesses, curate domain taste and intent, and hold the cryptographic `Ed25519` keys required at fiduciary boundaries — converting falling execution costs into broader human ownership rather than displacement.
 
+### 1.2 Open Blueprint & Falsifiable Public Telemetry ("Replication Encouraged")
+
+Alignment architectures defended by secrecy fail both scientifically and civilizationally: external researchers cannot falsify their claims, and competing labs cannot adopt their safeguards. AMOS Labs explicitly publishes this architecture as an **open, replicable blueprint** (`Apache-2.0` across `plumbline`, `amos-organism`, `amos-agent-cli`, `amos-desktop`, `amos-companion`, `amos-apps`, `amos-marketplace`, and `amos-protocol`) paired with a live public telemetry feed ([`marketplace.amoslabs.com/organism`](https://marketplace.amoslabs.com/organism)).
+
+Any frontier lab, startup, or independent builder can acquire or launch real businesses and test reality-coupled, constitutionally bounded RSI for themselves. If coupling self-improving systems to cryptographic host receipts, multi-horizon commercial accountability, and human fiduciary ownership produces safer outcomes than closed model-only self-play, **widespread replication is a feature, not a competitive leak** — shifting competition from secret alignment claims to execution speed, open verification standards, and real human utility.
+
 ---
 
 ## 2. System Topology & Threat Model
