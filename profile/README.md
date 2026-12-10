@@ -73,7 +73,8 @@ flowchart LR
 | --- | --- | --- |
 | [`amos-agent-cli`](https://github.com/amos-labs/amos-agent-cli) | Public | Always-on workstation CLI, `amosd` multi-agent DAG supervisor, local SQLite `CompanyBrain` (FTS5 memory, Initiative Ledger, Decision Inbox), multi-company portfolio commands, Strategy Gene consumption, and consent-gated episode sync. |
 | [`amos-agent`](https://github.com/amos-labs/amos-agent) | Public | Open-source native operator for the governed AMOS company brain — model-independent, locally capable, and human-governed. |
-| `amos-desktop` & `amos-companion` | Private | Executive desktop shell + 2-pane split coding cockpit (`Ed25519` hardware-bound approval challenges) and native iPhone companion for hands-free voice supervision, FTS5 continuity search, and mobile approvals. |
+| [`amos-desktop`](https://github.com/amos-labs/amos-desktop) | Public | Open-source native executive desktop shell + 2-pane split coding cockpit (Omarchy Linux, macOS, Windows) with multi-company switching and `Ed25519` hardware-bound approval challenges. |
+| [`amos-companion`](https://github.com/amos-labs/amos-companion) | Public | Open-source native iPhone companion for hands-free voice supervision, Action Button, Live Activities, FTS5 continuity search, and mobile approvals. |
 
 ### 2. Cloud Control Plane, App Launcher & Off-Site Workload Runner
 | Repository | Visibility | Role |
