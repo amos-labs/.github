@@ -3,6 +3,7 @@
 **Autonomous Management Operating System: Aligning Recursive Self-Improvement as a Constitutional Economic Organism for Operators, Micro-Businesses, Platform-on-Platform Verticals, and Human–AI Abundance**
 
 - **Website:** [https://amoslabs.com](https://amoslabs.com)
+- **Live Glass-Box Organism Observatory:** [https://marketplace.amoslabs.com/organism](https://marketplace.amoslabs.com/organism) (`GET /api/organism`)
 - **GitHub Organization:** [https://github.com/amos-labs](https://github.com/amos-labs)
 - **Live Commercial Marketplace:** [https://marketplace.amoslabs.com](https://marketplace.amoslabs.com)
 - **Cloud Control Plane & App Launcher:** [https://app.amoslabs.com/apps](https://app.amoslabs.com/apps)

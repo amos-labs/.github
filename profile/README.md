@@ -2,7 +2,7 @@
 
 **Autonomous Management Operating System** — building **aligned recursive self-improvement (RSI) and superintelligence** not as a closed monolith in a box, and not by pausing progress, but as an **open, constitutional economic organism** designed for human–AI coexistence and shared abundance.
 
-[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Technical White Paper (v1.2)**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Marketplace**](https://marketplace.amoslabs.com) · [**App Launcher**](https://app.amoslabs.com/apps)
+[**Website (`amoslabs.com`)**](https://amoslabs.com) · [**Live Organism Observatory (`marketplace.amoslabs.com/organism`)**](https://marketplace.amoslabs.com/organism) · [**Technical White Paper (v1.2)**](https://github.com/amos-labs/.github/blob/main/WHITEPAPER.md) · [**Marketplace**](https://marketplace.amoslabs.com) · [**App Launcher**](https://app.amoslabs.com/apps)
 
 ---
 
