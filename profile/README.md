@@ -43,7 +43,7 @@ At the same time, **an economic organism's intelligence lives in its active meta
 
 ```mermaid
 flowchart LR
-    Edge["Operator Edge (Apache-2.0)<br/>amos-agent-cli (Omarchy)<br/>amos-desktop · amos-companion (iOS)"]
+    Edge["Operator Edge<br/>amos-agent-cli · amos-desktop · amos-companion (iOS)"]
     Cloud["Governed Cloud Control Plane<br/>amos-managed-platform (Rust/Axum)<br/>FORCE RLS · OAuth 2.1 · App Launcher · Stripe Connect"]
     Proof["Constitutional Guardrails & Proofs<br/>plumbline (graduated from amos-protocol)<br/>Host Receipts · Ed25519 Human Authority Floor"]
     Intel["Multi-Speed Organism Brain<br/>amos-organism · AMOS Intelligence · expertcache<br/>HRR · Strategy Genes · Sleep SFT + Anchored DPO"]
@@ -64,7 +64,7 @@ flowchart LR
 
 | Track | Scope | Status |
 | --- | --- | --- |
-| **1. Production OS, Proof Gates & Live Commercial Fleet** | Governed Rust/Axum control plane (`FORCE RLS`, OAuth 2.1, App Launcher, Stripe Connect), Plumbline verification gates, open-source `amos-agent-cli` / `amos-desktop` / `amos-companion`, Nuvola Academy platform-on-platform composability, 12 live ECS micro-businesses + add-ons, and the live [Organism Observatory](https://marketplace.amoslabs.com/organism). | **Live in Production** |
+| **1. Production OS, Proof Gates & Live Commercial Fleet** | Governed Rust/Axum control plane (`FORCE RLS`, OAuth 2.1, App Launcher, Stripe Connect), Plumbline verification gates, `amos-agent-cli` / `amos-desktop` / open-source `amos-companion`, Nuvola Academy platform-on-platform composability, 12 live ECS micro-businesses + add-ons, and the live [Organism Observatory](https://marketplace.amoslabs.com/organism). | **Live in Production** |
 | **2. Bounded RSI Sleep Cycles (`amos-organism`)** | Live Strategy Gene serving, KMS-signed operational episode intake, 24/7 local RTX 5090 sleep harvesting, cloud QLoRA SFT + NLL-Anchored DPO consolidation, and deterministic `adapterAutoPromotion.js` gating. | **Active Training & Live Integration** |
 | **3. Decentralized Bounty & Settlement Rails (`amos-protocol`)** | Rust + Anchor 0.31.1 Solana workspace (`protocol-math`, `amos-relay`, `amos-oracle`, `amos-solana`) for proof-carrying bounties, anti-monopoly emission/payout caps, RSI-risk Oracle review, and portable reputation — kept strictly separated from USD Stripe Connect subscriptions until commercial volume triggers activation. | **Active Research / Alpha** |
 
@@ -72,12 +72,11 @@ flowchart LR
 
 ## Architecture by Layer
 
-### 1. Operator Edge (Open-Source Workstation ↔ Desktop ↔ Mobile)
+### 1. Operator Edge (Workstation ↔ Desktop ↔ Mobile)
 | Repository | Visibility | Role |
 | --- | --- | --- |
-| [`amos-agent-cli`](https://github.com/amos-labs/amos-agent-cli) | Public | Always-on workstation CLI, `amosd` multi-agent DAG supervisor, local SQLite `CompanyBrain` (FTS5 memory, Initiative Ledger, Decision Inbox), multi-company portfolio commands, Strategy Gene consumption, and consent-gated episode sync. |
-| [`amos-agent`](https://github.com/amos-labs/amos-agent) | Public | Open-source native operator for the governed AMOS company brain — model-independent, locally capable, and human-governed. |
-| [`amos-desktop`](https://github.com/amos-labs/amos-desktop) | Public (`Apache-2.0`) | Open-source native executive desktop shell + 2-pane split coding cockpit (Omarchy Linux, macOS, Windows) with multi-company switching and `Ed25519` hardware-bound approval challenges. |
+| `amos-agent-cli` | Private | Always-on workstation CLI, `amosd` multi-agent DAG supervisor, local SQLite `CompanyBrain` (FTS5 memory, Initiative Ledger, Decision Inbox), multi-company portfolio commands, Strategy Gene consumption, and consent-gated episode sync. |
+| `amos-desktop` | Private | Native executive desktop shell + 2-pane split coding cockpit (Omarchy Linux, macOS, Windows) with multi-company switching and `Ed25519` hardware-bound approval challenges. |
 | [`amos-companion`](https://github.com/amos-labs/amos-companion) | Public (`Apache-2.0`) | Open-source native iPhone companion for hands-free voice supervision, Action Button, Live Activities, FTS5 continuity search, and mobile approvals. |
 
 ### 2. Cloud Control Plane, App Launcher & Off-Site Workload Runner
@@ -89,7 +88,7 @@ flowchart LR
 | Repository | Visibility | Role |
 | --- | --- | --- |
 | [`plumbline`](https://github.com/amos-labs/plumbline) | Public | Proof-carrying CI/CD gate (graduated from `amos-protocol`) binding agent-authored PRs to a cryptographic `diff_sha256` receipt, real CI evidence, and a `self_modifying: true` human-review floor on protected auth, billing, migration, evaluator, and policy paths. |
-| [`amos-organism`](https://github.com/amos-labs/amos-organism) | Public | Multi-speed self-improving runtime: HRR + pheromone swarm routing, Strategy Gene extraction & S3 snapshot publishing, signed Platform/CLI/App episode intake, idle-aware sleep harvesting, and harness-gated QLoRA SFT + NLL-Anchored DPO consolidation. |
+| `amos-organism` | Private | Multi-speed self-improving runtime: HRR + pheromone swarm routing, Strategy Gene extraction & S3 snapshot publishing, signed Platform/CLI/App episode intake, idle-aware sleep harvesting, and harness-gated consolidation. |
 | [`expertcache`](https://github.com/amos-labs/expertcache) | Public | Page-aware Metal inference research for oversized sparse Mixture-of-Experts (MoE) models on Apple Silicon. |
 
 ### 4. Micro-Businesses, Vertical Add-ons & Open Bounty Protocol

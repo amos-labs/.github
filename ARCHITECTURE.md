@@ -9,7 +9,7 @@ This document covers the concrete runtime, deployment, agent-discovery, and comm
 
 ---
 
-## 1. Operator Edge (`amos-agent-cli`, `amos-agent`, `amos-desktop`, `amos-companion`)
+## 1. Operator Edge (`amos-agent-cli`, `amos-desktop`, `amos-companion`)
 
 Day-to-day supervision happens across open-source (`Apache-2.0`), local-first workstation and mobile clients rather than a monolithic web dashboard:
 
