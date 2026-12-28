@@ -117,13 +117,13 @@ flowchart TB
 2. **Speed-2 — Cultural Playbooks / Strategy Genes (Minutes, Non-Parametric):**
    Host-verified trajectories that clear quality and verification thresholds are distilled into structured **Strategy Genes**, published as signed S3 snapshots, and served (`GET /api/v1/apps/procedures`) to consented workspaces across Platform Missions, Hosted Assistant, `amosd` CLI, and vertical micro-businesses.
 3. **Speed-3 — Sleep-Cycle Weight Consolidation (Hours / Nightly, Parametric):**
-   KMS-signed operational episodes (`POST /api/v1/apps/episodes`) combine with idle-aware sleep harvests (`singleExplicit`, `singleImplicit`, `repairExplicit`, `repairImplicit` 2-turn verifier-repair episodes) inside a hash-bound training contract (`qwenAdapterTrainingContract.js`).
+   KMS-signed operational episodes (`POST /api/v1/apps/episodes`) combine with idle-aware sleep harvests (`singleExplicit`, `singleImplicit`, `repairExplicit`, `repairImplicit` 2-turn verifier-repair episodes) inside a hash-bound training contract (`sleepAdapterTrainingContract.js`).
    - **Stage A (QLoRA SFT):** Rank-32 LoRA adaptation across sparse-MoE projections with explicit/implicit rule-dropout balance.
    - **Stage B (Sequential Post-SFT NLL-Anchored DPO):** Reference log-probabilities are precomputed from the post-SFT checkpoint with LoRA dropout disabled, optimizing a preference margin (`beta = 0.1`) combined with a chosen-response NLL anchor (`nllWeight = 0.25`) over verified-chosen vs. verifier-rejected pairs (`644` pairs in Stage-1.2) — sharpening boundary discrimination without extra reference-model VRAM or likelihood collapse.
 4. **Speed-4 — Open Frontier Bounties (Ecosystem Timescale — `amos-protocol` Alpha):**
    Persistent failure clusters surfaced by `valueOfComputation` define bounded, verifiable problem specifications for external human or agent contributors, turning frontier bottlenecks into new verified training episodes once solved.
 
-### 3.1 Immutable Auto-Promotion Policy (`amos-qwen4-auto-promotion-v1`)
+### 3.1 Immutable Auto-Promotion Policy (`amos-auto-promotion-v1`)
 
 Routine adapter promotion replaces subjective human rubber-stamping with a deterministic, digest-verified harness ([`adapterAutoPromotion.js`](https://github.com/amos-labs/amos-organism/blob/main/swarm/src/adapterAutoPromotion.js)). A candidate adapter can advance to `canary` and `promoted` **if and only if** every invariant in `DEFAULT_PROMOTION_POLICY` holds simultaneously:
 

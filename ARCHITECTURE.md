@@ -14,7 +14,7 @@ This document covers the concrete runtime, deployment, agent-discovery, and comm
 Day-to-day supervision happens across open-source (`Apache-2.0`), local-first workstation and mobile clients rather than a monolithic web dashboard:
 
 - **Workstation (`amos-agent-cli` + `amosd` + `amos-desktop`):**
-  - Routes across local workstation models and frontier cloud models (Claude, Codex, GPT, Qwen) with a persistent multi-agent DAG supervisor (`amosd`).
+  - Routes across the local Lintel runtime and configured frontier cloud models (Claude, Codex, GPT) with a persistent multi-agent DAG supervisor (`amosd`).
   - Maintains a durable local SQLite **`CompanyBrain`** (`amos_brain.sqlite3`) with tenant-scoped FTS5 memories (`company:<tenant_id>`), an Initiative Ledger, a unified Decision Inbox, and bounded offline caches.
   - Supports multi-company portfolio operations directly from CLI or Desktop (`/company create`, `/company switch` with single-tenant OAuth token rotation and role recapping, `/company portfolio`, and `/inbox sync`) plus hardware-bound `AMOS-DESKTOP-APPROVAL-V1` `Ed25519` approval signing inside a 2-pane split coding cockpit.
 - **Mobile (`amos-companion`):**
